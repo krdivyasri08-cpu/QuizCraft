@@ -1,0 +1,53 @@
+
+{
+  "decks": [
+    {
+      "name": "Python",
+      "questions": [
+        {
+          "text": "Which language is Python?",
+          "answer": "programming language",
+          "choices": [
+            "Programming language",
+            "Markup language",
+            "Database",
+            "Operating system"
+          ]
+        },
+        {
+          "text": "Which keyword is used to define a function in Python?",
+          "answer": "def",
+          "choices": [
+            "function",
+            "def",
+            "define",
+            "fun"
+          ]
+        },
+        {
+          "text": "What is the output of 2 + 3?",
+          "answer": "5"
+        }
+      ]
+    },
+    {
+      "name": "DSA",
+      "questions": [
+        {
+          "text": "What does DSA stand for?",
+          "answer": "data structures and algorithms"
+        },
+        {
+          "text": "Which data structure follows FIFO?",
+          "answer": "queue",
+          "choices": [
+            "Stack",
+            "Queue",
+            "Tree",
+            "Graph"
+          ]
+        }
+      ]
+    }
+  ]
+}
